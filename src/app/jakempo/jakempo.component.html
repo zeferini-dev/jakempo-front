@@ -1,0 +1,27 @@
+<div class="jakempo card">
+  <div class="header">
+    <div>
+      <div class="h-title">Jakempo</div>
+      <div class="small">Pedra • Papel • Tesoura — jogue contra o computador</div>
+    </div>
+    <div class="score">Você: <strong>{{ game.playerScore }}</strong> • CPU: <strong>{{ game.computerScore }}</strong></div>
+  </div>
+
+  <div class="choices">
+    <button class="choice" *ngFor="let ch of game.choices" (click)="play(ch)" [class.selected]="game.playerChoice===ch">
+      {{ ch | titlecase }}
+    </button>
+  </div>
+
+  <div class="result">
+    <div>
+      <div class="small">Você: <strong>{{ game.playerChoice || '-' }}</strong></div>
+      <div class="small">Computador: <strong>{{ game.computerChoice || '-' }}</strong></div>
+    </div>
+    <div class="status">{{ resultText }}</div>
+  </div>
+
+  <div class="footer">
+    <button class="btn" (click)="reset()">Resetar</button>
+  </div>
+</div>

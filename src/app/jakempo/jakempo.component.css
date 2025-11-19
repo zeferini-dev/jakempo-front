@@ -1,0 +1,11 @@
+.card{background:#0b1220;padding:18px;border-radius:12px;color:#e6eef6;max-width:560px}
+.header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.h-title{font-weight:700;font-size:1.2rem}
+.small{font-size:0.9rem;color:#a8cfd6}
+.choices{display:flex;gap:10px;margin:14px 0}
+.choice{flex:1;padding:12px;border-radius:10px;border:0;background:rgba(255,255,255,0.03);color:inherit;cursor:pointer}
+.choice.selected{outline:3px solid rgba(6,182,212,0.14)}
+.result{display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px}
+.status{font-weight:700;color:#06b6d4}
+.footer{margin-top:12px;display:flex;gap:8px}
+.btn{background:#06b6d4;border:none;padding:8px 12px;color:#032024;border-radius:8px;cursor:pointer}
